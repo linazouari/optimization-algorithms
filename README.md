@@ -37,7 +37,7 @@ applied to two well-known combinatorial problems.
 
 ─ ks_genetic.py         # Knapsack: Genetic Algorithm
 
-##Implements 6 algorithms for both TSP and 0/1 Knapsack:
+## Implements 6 algorithms for both TSP and 0/1 Knapsack:
 - Greedy (deterministic & non-deterministic)
 - Local Search (first & best improvement, 2-opt / bit-flip)
 - Simulated Annealing (geometric cooling schedule)
