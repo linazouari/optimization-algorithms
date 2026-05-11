@@ -32,7 +32,9 @@ applied to two well-known combinatorial problems.
 ─ tsp_genetic.py        # TSP: Genetic Algorithm── ks_greedy.py          # Knapsack: Greedy algorithms
 
 ─ ks_local_search.py    # Knapsack: Local Search (FI & BI)
+
 ─ ks_sa.py              # Knapsack: Simulated Annealing
+
 ─ ks_genetic.py         # Knapsack: Genetic Algorithm
 
 ##Implements 6 algorithms for both TSP and 0/1 Knapsack:
@@ -40,4 +42,5 @@ applied to two well-known combinatorial problems.
 - Local Search (first & best improvement, 2-opt / bit-flip)
 - Simulated Annealing (geometric cooling schedule)
 - Genetic Algorithm (OX crossover for TSP, uniform for KS)
+  
   
